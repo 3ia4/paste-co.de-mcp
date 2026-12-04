@@ -1,6 +1,6 @@
 # paste-co.de-mcp
 
-MCP server + CLI for [paste-co.de](https://paste-co.de) (game cheat source archive / research hub).
+MCP server + CLI for [paste-co.de](https://paste-co.de) (game cheat source archive / research hub / Offsets / Sources).
 
 It lets an MCP client (OpenCode, Claude Desktop, Claude Code, etc.) search projects, read project code/metadata, list game updates, and download community offsets from paste-co.de.
 
