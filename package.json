@@ -1,0 +1,54 @@
+﻿{
+  "name": "paste-co-de-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server + CLI for browsing and extracting content from paste-co.de (game cheat source archive)",
+  "bin": {
+    "paste-co-de-mcp": "src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "paste-co.de",
+    "puppeteer",
+    "cloudflare",
+    "scraper",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3ia4/paste-co.de-mcp.git"
+  },
+  "homepage": "https://github.com/3ia4/paste-co.de-mcp",
+  "bugs": {
+    "url": "https://github.com/3ia4/paste-co.de-mcp/issues"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "pcd": "bun run src/cli.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "build": "bun build src/index.ts --target=bun --outdir=dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "cheerio": "^1.0.0",
+    "puppeteer-real-browser": "1.4.4",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.5",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
